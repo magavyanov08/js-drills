@@ -1,0 +1,19 @@
+{
+  "name": "js-drills",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Упражнения по JavaScript с автотестами: массивы, утилиты, асинхронность (WEB 3210, недели 4–5)",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "eslint": "^9.17.0",
+    "globals": "^15.14.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
